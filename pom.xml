@@ -13,8 +13,12 @@
 
   <groupId>com.example</groupId>
   <artifactId>nstandalone</artifactId>
-  <version>1.0</version>   <!-- IMPORTANT: remove SNAPSHOT -->
+  <version>1.0</version>
   <packaging>kjar</packaging>
+
+  <properties>
+    <maven.deploy.skip>true</maven.deploy.skip>
+  </properties>
 
   <build>
     <plugins>
